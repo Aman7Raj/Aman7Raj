@@ -7,7 +7,7 @@
 
 <!-- Status Badges -->
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE+VIEWS&color=0e4429&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Aman7raj&label=PROFILE+VIEWS&color=0e4429&style=for-the-badge" alt="Profile Views" />
   &nbsp;
   <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-2ea043?style=for-the-badge&logo=checkmarx&logoColor=2ea043&labelColor=000000" alt="Status: Open to Work" />
   &nbsp;
