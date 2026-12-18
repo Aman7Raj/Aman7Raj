@@ -26,17 +26,14 @@
 <!-- Contribution Graph (Snake or Custom Dark/Gold Heatmap) -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Aman7Raj&bg_color=0d1117&color=e6edf3&line=d29922&point=f2cc60&area=true&area_color=5a3e0a&hide_border=true" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aman7Raj&bg_color=0d1117&color=e6edf3&line=d29922&point=f2cc60&area=true&area_color=5a3e0a&hide_border=true" width="95%" alt="Contribution Graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=https://github.com/Aman7Raj&bg_color=0d1117&color=e6edf3&line=d29922&point=f2cc60&area=true&area_color=5a3e0a&hide_border=true" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=[Aman7Raj](https://github.com/Aman7Raj)&bg_color=0d1117&color=e6edf3&line=d29922&point=f2cc60&area=true&area_color=5a3e0a&hide_border=true" width="95%" alt="Contribution Graph" />
   </picture>
 </div>
 
 <br/>
 
-<!-- Footer Quote Wave Banner -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:082817,50:050a0e,100:000000&height=140&section=footer&text=%22Write%20code%20that%20works.%20Then%20write%20code%20that%20lasts.%22&fontSize=22&fontColor=3fb950&fontAlignY=58" width="100%" alt="Quote Banner" />
-</div>
+
 
 
 # 💫 About Me:
@@ -95,6 +92,10 @@ I’m Aman Raj, a Computer Science student with a strong interest in software de
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aman7Raj&theme=tokyonight" />
 </p>
 
+<!-- Footer Quote Wave Banner -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:082817,50:050a0e,100:000000&height=140&section=footer&text=%22Write%20code%20that%20works.%20Then%20write%20code%20that%20lasts.%22&fontSize=22&fontColor=3fb950&fontAlignY=58" width="100%" alt="Quote Banner" />
+</div>
 
 ---
 
